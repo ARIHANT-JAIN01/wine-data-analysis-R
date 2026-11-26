@@ -1,0 +1,1 @@
+coef(back_tune$finalModel, back_tune$bestTune$nvmax)

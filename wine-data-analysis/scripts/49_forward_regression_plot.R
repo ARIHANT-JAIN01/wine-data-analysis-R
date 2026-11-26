@@ -1,0 +1,7 @@
+qplot(test_results$frw, test_results$density) +
+  labs(title = "Forward Regression Observed VS Predicted", x = "Predicted", y =
+         "Observed") +
+  geom_abline(intercept = 0,
+              slope = 1,
+              colour = "hotpink") +
+  theme_bw()
